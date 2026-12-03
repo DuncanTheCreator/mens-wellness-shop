@@ -1,76 +1,126 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Men's Wellness Shop - Durban | 18+</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MenWellnessShop | Phoenix Durban - Fitness, Massage & Event Companions</title>
+<meta name="description" content="MenWellnessShop Phoenix - Professional male personal trainers, massage therapists & event companions. 18+ only. Non-sexual wellness services only. Book via WhatsApp.">
 <style>
-body { font-family: Arial; text-align: center; background: #111; color: white; padding: 20px; }
-h1 { color: #d4af37; }
-.shop { background: #1e1e1e; padding: 20px; margin: 15px; border-radius: 15px; }
-button { background: #d4af37; border: none; padding: 12px 25px; border-radius: 10px; font-size: 16px; font-weight: bold; }
-.age { background: #222; padding: 30px; border-radius: 15px; margin-top: 50px; }
-.price { color: #4caf50; font-size: 20px; font-weight: bold; }
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:#0A1128;color:#fff}
+a{text-decoration:none}
+.top{background:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.top img{height:52px;width:auto;border-radius:8px}
+.btn{background:#C9A227;color:#0A1128!important;padding:13px 20px;border-radius:8px;font-weight:900;display:inline-block;text-align:center}
+.hero{padding:40px 20px;max-width:1100px;margin:auto;display:flex;flex-wrap:wrap;gap:28px;align-items:center}
+.hero-left{flex:1;min-width:280px}
+.hero-left h1{font-size:42px;line-height:1.05}
+.hero-left h1 span{color:#C9A227}
+.hero-left p{margin:16px 0;font-size:18px;color:#ddd;line-height:1.5}
+.hero-right{flex:1;min-width:280px;text-align:center}
+.hero-right img{width:100%;max-width:480px;border-radius:14px}
+.badge{background:#C9A227;color:#0A1128;padding:8px 14px;border-radius:20px;font-weight:900;font-size:13px;display:inline-block;margin-bottom:12px}
+.section{padding:36px 20px;max-width:1100px;margin:auto}
+.section h2{text-align:center;font-size:30px;margin-bottom:8px}
+.sub{text-align:center;color:#ccc;margin-bottom:28px}
+.grid{display:flex;flex-wrap:wrap;gap:20px}
+.card{flex:1;min-width:260px;background:#fff;color:#111;padding:24px;border-radius:14px}
+.card h3{font-size:22px;margin-bottom:10px}
+.card p{color:#444;line-height:1.5}
+.price-card{background:#fff;color:#111;border:3px solid #C9A227;border-radius:14px;padding:26px;flex:1;min-width:260px;position:relative}
+.price{font-size:36px;font-weight:900;margin:10px 0}
+.price small{font-size:16px}
+.price-card ul{margin:14px 0 18px 18px;line-height:1.7}
+.legal{background:#FFF3CD;color:#333;padding:18px 20px;text-align:center;font-size:14px;line-height:1.6}
+.footer{background:#000;color:#ccc;text-align:center;padding:20px 14px;font-size:14px;line-height:1.6}
+.float{position:fixed;bottom:18px;right:18px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;font-weight:900;box-shadow:0 5px 15px rgba(0,0,0,.4);z-index:99}
+@media(max-width:600px){.hero-left h1{font-size:32px}}
 </style>
 </head>
 <body>
 
-<div id="ageGate" class="age">
-<h1>🔞 18+ Only</h1>
-<p>This shop is for adults 18 years and older only.</p>
-<p>Discreet packaging. Discreet billing.</p>
-<button onclick="enterShop()">I am 18+ - Enter Shop</button>
-<br><br>
-<button onclick="alert('You must be 18+ to enter')">I am under 18</button>
+<div class="top">
+  <!-- Upload your shield logo as logo.jpg in GitHub, then it will show here -->
+  <img src="logo.jpg" alt="MenWellnessShop Logo">
+  <a class="btn" href="https://wa.me/27694673884?text=Hi%20MenWellnessShop!%20I%20want%20to%20book%20a%20wellness%20session">Book Now</a>
 </div>
 
-<div id="shop" style="display:none;">
-<h1>Men's Wellness Shop</h1>
-<p>Durban, South Africa 🇿🇦 | Discreet Delivery Nationwide</p>
-<p>📦 All orders in plain packaging</p>
-
-<div class="shop">
-<h2>Grooming & Care Kit</h2>
-<p>Premium grooming essentials for men</p>
-<p class="price">R349</p>
-<button onclick="order('Grooming & Care Kit - R349')">Order on WhatsApp</button>
+<div class="hero">
+  <div class="hero-left">
+    <div class="badge">📍 PHOENIX, DURBAN • 18+ ONLY</div>
+    <h1>Look Good.<br>Feel Good.<br><span>Be Confident.</span></h1>
+    <p>MenWellnessShop connects you with professional, fit and active men in Phoenix for fitness training, wellness, massage and event companionship.</p>
+    <p><b>Professional. Discreet. Respectful.</b></p>
+    <a class="btn" href="https://wa.me/27694673884?text=Hi%20MenWellnessShop!%20I%20want%20to%20book%20a%20wellness%20session">Book on WhatsApp →</a>
+    <p style="font-size:13px;margin-top:12px;color:#aaa">Non-sexual wellness services only. All providers are 18+ and verified.</p>
+  </div>
+  <div class="hero-right">
+    <!-- Upload the fitness photo as fitness.jpg in GitHub -->
+    <img src="fitness.jpg" alt="MenWellnessShop Fitness Training Phoenix">
+  </div>
 </div>
 
-<div class="shop">
-<h2>Wellness & Performance - Pack 1</h2>
-<p>Men's wellness supplements & care</p>
-<p class="price">R499</p>
-<button onclick="order('Wellness Pack 1 - R499')">Order on WhatsApp</button>
+<div class="section">
+  <h2>What We Offer</h2>
+  <p class="sub">All services are professional, non-sexual wellness services.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>💪 Personal Training</h3>
+      <p>1-on-1 gym sessions, home workouts, running partner and fitness coaching with a fit, motivated trainer in Phoenix.</p>
+    </div>
+    <div class="card">
+      <h3>💆 Professional Massage</h3>
+      <p>Relaxing, professional sports & wellness massage by trained providers. In a safe, professional setting.</p>
+    </div>
+    <div class="card">
+      <h3>🎉 Event Companion</h3>
+      <p>A confident, well-dressed companion for brunches, photoshoots, weddings, corporate events and functions. Photos, conversation, good company.</p>
+    </div>
+  </div>
 </div>
 
-<div class="shop">
-<h2>Wellness & Performance - Pack 2</h2>
-<p>Complete wellness bundle</p>
-<p class="price">R799</p>
-<button onclick="order('Wellness Pack 2 - R799')">Order on WhatsApp</button>
+<div class="section" style="background:#111A3A;border-radius:14px">
+  <h2>Choose Your Package</h2>
+  <p class="sub">Book via WhatsApp. Pay on confirmation. Phoenix & surrounding areas.</p>
+  <div class="grid">
+    <div class="price-card">
+      <h3>Essential Package</h3>
+      <div class="price">R700 <small>per session</small></div>
+      <ul>
+        <li>1 Hour Personal Training Session</li>
+        <li>Wellness Consultation + Fitness Plan</li>
+        <li>1 Provider - Your Choice</li>
+        <li>Phoenix Area</li>
+      </ul>
+      <a class="btn" style="width:100%" href="https://wa.me/27694673884?text=Hi%20MenWellnessShop!%20I%20want%20the%20R700%20Essential%20Package">Book R700 Package</a>
+    </div>
+    <div class="price-card">
+      <div style="background:#C9A227;color:#0A1128;padding:6px 12px;border-radius:20px;font-weight:900;font-size:13px;display:inline-block">MOST POPULAR</div>
+      <h3 style="margin-top:10px">Premium Package</h3>
+      <div class="price">R998 <small>per session</small></div>
+      <ul>
+        <li>2 Hours - Training + Massage Combo</li>
+        <li>Personalised Meal + Wellness Plan</li>
+        <li>Priority Booking + Discreet Service</li>
+        <li>Phoenix + Durban North Delivery</li>
+      </ul>
+      <a class="btn" style="width:100%" href="https://wa.me/27694673884?text=Hi%20MenWellnessShop!%20I%20want%20the%20R998%20Premium%20Package">Book R998 Premium</a>
+    </div>
+  </div>
 </div>
 
-<div class="shop">
-<h2>Private Collection Item</h2>
-<p>Discreet adult wellness product - Details on WhatsApp</p>
-<p class="price">R999</p>
-<button onclick="order('Private Collection Item - R999')">Ask on WhatsApp</button>
+<div class="legal">
+  <b>Important - Please Read:</b><br>
+  MenWellnessShop provides <b>non-sexual wellness services only</b> - fitness training, professional massage and event companionship. No sexual services are offered or permitted. All clients and providers must be 18+. We reserve the right to refuse any booking that violates this policy. Be respectful at all times.
 </div>
 
-<br>
-<p>How ordering works: Tap a button -> WhatsApp opens -> We confirm price + delivery</p>
-<p>Cash on Delivery / EFT Available</p>
+<div class="footer">
+  <b>MenWellnessShop • Phoenix, Durban</b><br>
+  WhatsApp: 069 467 3884 • 18+ Only<br>
+  © 2026 MenWellnessShop. All rights reserved.
 </div>
 
-<script>
-function enterShop() {
-  document.getElementById('ageGate').style.display = 'none';
-  document.getElementById('shop').style.display = 'block';
-}
-function order(product) {
-  let msg = "Hi, I want to order: " + product;
-  let phone = "27820000000"; // CHANGE THIS TO YOUR WHATSAPP NUMBER
-  window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(msg));
-}
-</script>
+<a class="float" href="https://wa.me/27694673884?text=Hi%20MenWellnessShop!%20I%20want%20to%20book%20a%20wellness%20session">💬 Book on WhatsApp</a>
 
 </body>
 </html>
