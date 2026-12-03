@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Men's Wellness Shop - Durban | 18+</title>
+<style>
+body { font-family: Arial; text-align: center; background: #111; color: white; padding: 20px; }
+h1 { color: #d4af37; }
+.shop { background: #1e1e1e; padding: 20px; margin: 15px; border-radius: 15px; }
+button { background: #d4af37; border: none; padding: 12px 25px; border-radius: 10px; font-size: 16px; font-weight: bold; }
+.age { background: #222; padding: 30px; border-radius: 15px; margin-top: 50px; }
+.price { color: #4caf50; font-size: 20px; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<div id="ageGate" class="age">
+<h1>🔞 18+ Only</h1>
+<p>This shop is for adults 18 years and older only.</p>
+<p>Discreet packaging. Discreet billing.</p>
+<button onclick="enterShop()">I am 18+ - Enter Shop</button>
+<br><br>
+<button onclick="alert('You must be 18+ to enter')">I am under 18</button>
+</div>
+
+<div id="shop" style="display:none;">
+<h1>Men's Wellness Shop</h1>
+<p>Durban, South Africa 🇿🇦 | Discreet Delivery Nationwide</p>
+<p>📦 All orders in plain packaging</p>
+
+<div class="shop">
+<h2>Grooming & Care Kit</h2>
+<p>Premium grooming essentials for men</p>
+<p class="price">R349</p>
+<button onclick="order('Grooming & Care Kit - R349')">Order on WhatsApp</button>
+</div>
+
+<div class="shop">
+<h2>Wellness & Performance - Pack 1</h2>
+<p>Men's wellness supplements & care</p>
+<p class="price">R499</p>
+<button onclick="order('Wellness Pack 1 - R499')">Order on WhatsApp</button>
+</div>
+
+<div class="shop">
+<h2>Wellness & Performance - Pack 2</h2>
+<p>Complete wellness bundle</p>
+<p class="price">R799</p>
+<button onclick="order('Wellness Pack 2 - R799')">Order on WhatsApp</button>
+</div>
+
+<div class="shop">
+<h2>Private Collection Item</h2>
+<p>Discreet adult wellness product - Details on WhatsApp</p>
+<p class="price">R999</p>
+<button onclick="order('Private Collection Item - R999')">Ask on WhatsApp</button>
+</div>
+
+<br>
+<p>How ordering works: Tap a button -> WhatsApp opens -> We confirm price + delivery</p>
+<p>Cash on Delivery / EFT Available</p>
+</div>
+
+<script>
+function enterShop() {
+  document.getElementById('ageGate').style.display = 'none';
+  document.getElementById('shop').style.display = 'block';
+}
+function order(product) {
+  let msg = "Hi, I want to order: " + product;
+  let phone = "27820000000"; // CHANGE THIS TO YOUR WHATSAPP NUMBER
+  window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(msg));
+}
+</script>
+
+</body>
+</html>
